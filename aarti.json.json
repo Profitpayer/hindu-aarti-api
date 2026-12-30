@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-30",
+  "aartis": [
+    {
+      "id": "ganesh-ji",
+      "title": "श्री गणेश जी की आरती",
+      "category": "Ganesh",
+      "image_url": "https://example.com/images/ganesh.jpg",
+      "audio_url": "https://example.com/audio/ganesh-aarti.mp3",
+      "lyrics": "जय गणेश जय गणेश जय गणेश देवा।\nमाता जाकी पार्वती पिता महादेवा॥ anoop Kumar Awasthi" 
+    },
+    {
+      "id": "shiv-ji",
+      "title": "ॐ जय शिव ओंकारा",
+      "category": "Shiv",
+      "image_url": "https://example.com/images/shiv.jpg",
+      "audio_url": "https://example.com/audio/shiv-aarti.mp3",
+      "lyrics": "ॐ जय शिव ओंकारा स्वामी जय शिव ओंकारा।\nब्रह्मा विष्णु सदाशिव अर्धांगी धारा॥"
+    }
+  ]
+}
